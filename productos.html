@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<title>Productos</title>
+<link rel="stylesheet" href="estilo.css">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body class="pagina-productos">
+
+<header>
+<nav class="navbar">
+<div class="menu-toggle" onclick="toggleMenu()">
+☰</div>
+<div class="logo">
+<img src="logoCafe.png" alt="logoCafe">
+</div>
+
+<div class="nombre">
+Caffe Dolce Vita
+</div>
+
+<ul class="menu">
+
+<li>
+<a href="CarroDeCompras.html" class="btn-carrito">
+
+<img src="carrito.png" alt="carrito">
+
+<span id="contador-carrito">0</span>
+
+</a>
+</li>
+
+<li><a href="index.html">Inicio</a></li>
+<li><a href="nosotros.html">Nosotros</a></li>
+<li><a href="productos.html">Productos</a></li>
+<li><a href="contactos.html">Contactos</a></li>
+
+</ul>
+
+</nav>
+</header>
+
+<section class="contenedor-productos">
+
+<div class="presentacion">
+
+<h1>Nuestros Productos</h1>
+
+<p><h3>
+Descubre la selecci&oacute;n de caf&eacute; y cacao de la m&aacute;s alta calidad,
+cultivados y procesados con pasi&oacute;n en Ecuador.
+Cada grano representa nuestro compromiso con la excelencia
+y el amor por la Dolce Vita.
+</h3></p>
+
+</div>
+
+<div class="grid-productos">
+
+<!-- PRODUCTO 1 -->
+<div class="producto">
+<div class="img-producto"><img src="producto1.jpg"></div>
+<p>Caf&eacute; Premium de altura.</p>
+
+<button
+class="btn-comprar"
+data-nombre="Café Premium de altura"
+data-precio="10"
+data-imagen="producto1.jpg">
+Añadir al carrito
+</button>
+
+<div class="contador">
+<button class="btn-restar">-</button>
+<span class="cantidad">1</span>
+<button class="btn-sumar">+</button>
+</div>
+</div>
+
+<!-- PRODUCTO 2 -->
+<div class="producto">
+<div class="img-producto"><img src="producto2.jpg"></div>
+<p>Caf&eacute; tostado artesanal.</p>
+
+<button
+class="btn-comprar"
+data-nombre="Café tostado artesanal"
+data-precio="12"
+data-imagen="producto2.jpg">
+Añadir al carrito
+</button>
+
+<div class="contador">
+<button class="btn-restar">-</button>
+<span class="cantidad">1</span>
+<button class="btn-sumar">+</button>
+</div>
+</div>
+
+<!-- PRODUCTO 3 -->
+<div class="producto">
+<div class="img-producto"><img src="producto3.jpg"></div>
+<p>Caf&eacute; org&aacute;nico seleccionado.</p>
+
+<button
+class="btn-comprar"
+data-nombre="Café orgánico seleccionado"
+data-precio="11"
+data-imagen="producto3.jpg">
+Añadir al carrito
+</button>
+
+<div class="contador">
+<button class="btn-restar">-</button>
+<span class="cantidad">1</span>
+<button class="btn-sumar">+</button>
+</div>
+</div>
+
+<!-- PRODUCTO 4 -->
+<div class="producto">
+<div class="img-producto"><img src="producto4.png"></div>
+<p>Granos de caf&eacute; de exportaci&oacute;n.</p>
+
+<button
+class="btn-comprar"
+data-nombre="Granos de café de exportación"
+data-precio="14"
+data-imagen="producto4.png">
+Añadir al carrito
+</button>
+
+<div class="contador">
+<button class="btn-restar">-</button>
+<span class="cantidad">1</span>
+<button class="btn-sumar">+</button>
+</div>
+</div>
+
+<!-- PRODUCTO 5 -->
+<div class="producto">
+<div class="img-producto"><img src="producto5.png"></div>
+<p>Cacao fino ecuatoriano.</p>
+
+<button
+class="btn-comprar"
+data-nombre="Cacao fino ecuatoriano"
+data-precio="13"
+data-imagen="producto5.png">
+Añadir al carrito
+</button>
+
+<div class="contador">
+<button class="btn-restar">-</button>
+<span class="cantidad">1</span>
+<button class="btn-sumar">+</button>
+</div>
+</div>
+
+<!-- PRODUCTO 6 -->
+<div class="producto">
+<div class="img-producto"><img src="producto6.png"></div>
+<p>Caf&eacute; molido tradicional.</p>
+
+<button
+class="btn-comprar"
+data-nombre="Café molido tradicional"
+data-precio="9"
+data-imagen="producto6.png">
+Añadir al carrito
+</button>
+
+<div class="contador">
+<button class="btn-restar">-</button>
+<span class="cantidad">1</span>
+<button class="btn-sumar">+</button>
+</div>
+</div>
+
+<!-- PRODUCTO 7 -->
+<div class="producto">
+<div class="img-producto"><img src="producto7.jpg"></div>
+<p>Caf&eacute; gourmet.</p>
+
+<button
+class="btn-comprar"
+data-nombre="Café gourmet"
+data-precio="15"
+data-imagen="producto7.jpg">
+Añadir al carrito
+</button>
+
+<div class="contador">
+<button class="btn-restar">-</button>
+<span class="cantidad">1</span>
+<button class="btn-sumar">+</button>
+</div>
+</div>
+
+<!-- PRODUCTO 8 -->
+<div class="producto">
+<div class="img-producto"><img src="producto8.png"></div>
+<p>Selecci&oacute;n especial de caf&eacute;.</p>
+
+<button
+class="btn-comprar"
+data-nombre="Selección especial de café"
+data-precio="16"
+data-imagen="producto8.png">
+Añadir al carrito
+</button>
+
+<div class="contador">
+<button class="btn-restar">-</button>
+<span class="cantidad">1</span>
+<button class="btn-sumar">+</button>
+</div>
+</div>
+
+<!-- PRODUCTO 9 -->
+<div class="producto">
+<div class="img-producto"><img src="producto9.jpg"></div>
+<p>Cacao de alta calidad.</p>
+
+<button
+class="btn-comprar"
+data-nombre="Cacao de alta calidad"
+data-precio="12"
+data-imagen="producto9.jpg">
+Añadir al carrito
+</button>
+
+<div class="contador">
+<button class="btn-restar">-</button>
+<span class="cantidad">1</span>
+<button class="btn-sumar">+</button>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<footer class="footer-contacto">
+<div class="footer-contenido">
+
+<div class="contacto-item">
+<strong>N&uacute;mero:</strong>
+<p>0958894591</p>
+</div>
+
+<div class="contacto-item">
+<strong>Facebook:</strong>
+<p>CaffeDolceVita</p>
+</div>
+
+<div class="contacto-item">
+<strong>Instagram:</strong>
+<p>CaffeDolce_Vita</p>
+</div>
+
+<div class="contacto-item">
+<strong>Direcci&oacute;n:</strong>
+<p>Pichincha, Machachi, Aloas&iacute;</p>
+</div>
+
+</div>
+</footer>
+<script>
+
+document.addEventListener("DOMContentLoaded", () => {
+
+/* CONTADOR NAV */
+
+function actualizarContador(){
+
+let carrito = JSON.parse(localStorage.getItem("carrito")) || [];
+
+let total = 0;
+
+carrito.forEach(p => {
+    total += p.cantidad;
+});
+
+let contador = document.getElementById("contador-carrito");
+
+if(contador){
+    contador.textContent = total;
+}
+
+}
+
+actualizarContador();
+
+/* CARRITO */
+
+let carrito = JSON.parse(localStorage.getItem("carrito")) || [];
+
+document.querySelectorAll(".producto").forEach(producto => {
+
+let cantidadTexto = producto.querySelector(".cantidad");
+let sumar = producto.querySelector(".btn-sumar");
+let restar = producto.querySelector(".btn-restar");
+let boton = producto.querySelector(".btn-comprar");
+
+let valor = 1;
+
+/* BOTONES + - */
+
+sumar.addEventListener("click", () => {
+    valor++;
+    cantidadTexto.textContent = valor;
+});
+
+restar.addEventListener("click", () => {
+    if(valor > 1){
+        valor--;
+        cantidadTexto.textContent = valor;
+    }
+});
+
+/* AÑADIR AL CARRITO */
+
+boton.addEventListener("click", () => {
+
+let nombre = boton.getAttribute("data-nombre");
+let precio = parseFloat(boton.getAttribute("data-precio"));
+let imagen = boton.getAttribute("data-imagen"); //  NUEVO
+
+let productoExistente = carrito.find(p => p.nombre === nombre);
+
+if(productoExistente){
+    productoExistente.cantidad += valor;
+}else{
+    carrito.push({
+        nombre: nombre,
+        precio: precio,
+        cantidad: valor,
+        imagen: imagen // SE GUARDA
+    });
+}
+
+localStorage.setItem("carrito", JSON.stringify(carrito));
+
+actualizarContador();
+
+/* ANIMACIÓN */
+
+let contador = document.getElementById("contador-carrito");
+
+if(contador){
+    contador.style.transform = "scale(1.3)";
+    setTimeout(() => {
+        contador.style.transform = "scale(1)";
+    }, 200);
+}
+
+});
+
+});
+
+});
+
+</script>
+</body>
+</html>
